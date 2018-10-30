@@ -6,4 +6,4 @@
 * Lorenzo Framba
 
 ## **Link Apiary:** https://proging2.docs.apiary.io/#
-## **Link Heroku:**
+## **Link Heroku:** https://proging2.herokuapp.com/
