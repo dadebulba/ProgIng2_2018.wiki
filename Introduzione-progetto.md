@@ -5,5 +5,5 @@
 * Morgan Malavasi
 * Lorenzo Framba
 
-## **Link Apiary:**
+## **Link Apiary:** https://proging2.docs.apiary.io/#
 ## **Link Heroku:**
